@@ -42,6 +42,7 @@ TS_SEARCH_PATHS=(
 	"$HOME/.config/waybar"
 	"$HOME/.config/systemd"
 	"$HOME/.config/vsg"
+	"$HOME/.config/rofi"
 	"$HOME/.config/zsh"
 	"$HOME/.config/tmux-sessionizer-config"
 	"$HOME/.local/tmux-sessionizer-local"
