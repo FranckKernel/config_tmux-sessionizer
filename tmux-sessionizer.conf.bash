@@ -91,6 +91,11 @@ TS_SEARCH_PATHS=(
 	"$HOME/Documents/University-Poly/Sem1/INF3500/Labs/inf3500-a26-g2-labo2-franckkernel"
 	"$HOME/Documents/University (Poly)/Semester 1/INF3500"
 
+	"$HOME/Documents/University-Poly/Sem1/INF3610/"
+	"$HOME/Documents/University-Poly/Sem1/INF3610/Labs/"
+	"$HOME/Documents/University-Poly/Sem1/INF3610/Labs/Labo1"
+	"$HOME/Documents/University-Poly/Sem1/INF3610/Labs/Labo1/src"
+
 	"
 "
 )
