@@ -28,6 +28,7 @@ TS_SEARCH_PATHS=(
 	"$HOME/.config/hypr"
 	"$HOME/.config/i3"
 
+	"$HOME/.config/dwm"
 	"$HOME/.config/eww"
 	"$HOME/.config/nvim"
 	"$HOME/.config/nvim/meld_like_merge"
